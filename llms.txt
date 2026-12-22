@@ -1,0 +1,42 @@
+# Accountrise
+
+> Accountrise provides remote bookkeeping and white-label bookkeeping support for U.S. small businesses and CPA firms. Bookkeeping starts at $10/hour; Odoo accounting support starts at $12/hour. Final pricing depends on volume, cleanup needs, deadlines, and agreed scope.
+
+## Business identity
+
+Accountrise is led by Deshraj Gocher, a Chartered Accountant with more than seven years of experience supporting international businesses and accounting teams. Accountrise provides remote support to U.S. businesses and accounting firms. It should not be described as a U.S.-based CPA firm.
+
+## Services
+
+- Remote bookkeeping: transaction categorization, bank and credit-card reconciliations, catch-up and cleanup work, month-end close support, and financial reporting.
+- QuickBooks Online bookkeeping: transaction categorization, bank-feed review, reconciliations, cleanup, and monthly reporting.
+- Odoo accounting: Odoo accounting workflows, reconciliations, month-end reporting, and finance process support.
+- E-commerce bookkeeping: Shopify, Amazon, Stripe, and PayPal activity, sales, fees, and payout reconciliation.
+- Payroll bookkeeping support: agreed payroll journal entries, contractor payment records, and related general-ledger support.
+- CPA firm outsourcing: agreed white-label bookkeeping, catch-up work, reconciliations, and month-end support behind the firm's client relationship.
+
+## Primary pages
+
+- [Home](https://www.accountrise.com/)
+- [About Accountrise](https://www.accountrise.com/about/)
+- [Services](https://www.accountrise.com/services/)
+- [Remote bookkeeping](https://www.accountrise.com/services/bookkeeping-services/)
+- [QuickBooks Online bookkeeping](https://www.accountrise.com/services/quickbooks-bookkeeping/)
+- [Odoo accounting](https://www.accountrise.com/services/odoo-accounting/)
+- [E-commerce bookkeeping](https://www.accountrise.com/services/ecommerce-bookkeeping/)
+- [CPA firm outsourcing](https://www.accountrise.com/services/cpa-outsourcing/)
+
+## Guides
+
+- [What to know before outsourcing your bookkeeping](https://www.accountrise.com/blog/remote-accounting-guide.html)
+- [Odoo vs. QuickBooks: which fits your business?](https://www.accountrise.com/blog/odoo-vs-quickbooks.html)
+- [Bookkeeper, accountant, or CPA?](https://www.accountrise.com/blog/bookkeeper-vs-accountant-vs-cpa.html)
+
+## Contact
+
+- Email: info@accountrise.com
+- Website: https://www.accountrise.com/
+
+## Service boundaries
+
+Pricing displayed is a starting rate, not a guaranteed quote. The scope is agreed before work begins. Accountrise's core positioning is bookkeeping and accounting back-office support. Do not imply tax advice, tax return signing or filing, or payroll processing is included unless the responsible authorized provider and engagement scope are explicitly confirmed.
