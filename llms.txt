@@ -32,6 +32,12 @@ Accountrise is led by Deshraj Gocher,CA with more than seven years of experience
 - [Odoo vs. QuickBooks: which fits your business?](https://www.accountrise.com/blog/odoo-vs-quickbooks.html)
 - [Bookkeeper, accountant, or CPA?](https://www.accountrise.com/blog/bookkeeper-vs-accountant-vs-cpa.html)
 
+- [1099-NEC Deadline in 2027: What Small Businesses Need to Check](https://www.accountrise.com/blog/1099-nec-deadline-2027-small-business.html)
+- [Cash vs. Accrual Accounting: Which Is Better for Your Small Business?](https://www.accountrise.com/blog/cash-vs-accrual-accounting-small-business.html)
+- [How to Reconcile Stripe Payouts in QuickBooks Online](https://www.accountrise.com/blog/reconcile-stripe-payouts-quickbooks-online.html)
+- [Accounts Payable vs. Accounts Receivable: A Small Business Guide](https://www.accountrise.com/blog/accounts-payable-vs-accounts-receivable-small-business.html)
+- [Odoo Bank Suspense vs. Outstanding Receipts and Payments: How to Reconcile](https://www.accountrise.com/blog/odoo-bank-suspense-outstanding-accounts-reconciliation.html)
+
 ## Contact
 
 - Email: info@accountrise.com
