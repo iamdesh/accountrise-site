@@ -61,6 +61,14 @@ Accountrise is led by Deshraj Gocher,CA with more than seven years of experience
 
 Illustrative fixed project estimates: targeted cleanup or review $250–$500 (not a full-year rebuild); simple full-year historical catch-up $750–$1,250; more active full-year catch-up $1,500–$2,500+. Actual quotes depend on records, transactions, accounts and agreed scope. Standard bookkeeping starts at $10/hour, catch-up and cleanup at $15/hour, Odoo support at $12/hour, and ongoing monthly bookkeeping at $249/month (equivalent to $2,988 for 12 months at the starting rate). Historical catch-up is not an annual subscription. Tax preparation and filing are not included unless separately agreed with an authorized provider.
 
+## January 2027 bookkeeping guides
+
+- [Bookkeeping for Independent Contractors: Get Your 2026 Schedule C Records Ready](https://www.accountrise.com/blog/bookkeeping-for-independent-contractors-schedule-c.html)
+- [QuickBooks Showing Duplicate Income? Fix Invoice Payments and Bank Deposits](https://www.accountrise.com/blog/quickbooks-duplicate-income-bank-feeds.html)
+- [Odoo GRNI Reconciliation: Goods Received Not Invoiced at Month-End](https://www.accountrise.com/blog/odoo-grni-bills-to-receive-reconciliation.html)
+- [Shopify Bookkeeping in QuickBooks: Reconcile Sales, Fees and Payouts](https://www.accountrise.com/blog/shopify-bookkeeping-quickbooks-payout-reconciliation.html)
+- [Owner Draws and Personal Expenses in QuickBooks: A Guide for Single-Member LLCs](https://www.accountrise.com/blog/llc-owner-draw-personal-expenses-quickbooks.html)
+
 ## Contact
 
 - Email: info@accountrise.com
